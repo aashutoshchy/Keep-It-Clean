@@ -8,6 +8,8 @@ TagManager:
   - Door
   - CeilingFan
   - Trash
+  - NoticeBoard
+  - NoticeInfo
   layers:
   - Default
   - TransparentFX

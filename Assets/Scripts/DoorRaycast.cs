@@ -16,12 +16,20 @@ public class DoorRaycast : MonoBehaviour
             {
                 Debug.Log("Hit: " + hit.collider.name);
 
+                // Door
                 Door door = hit.collider.GetComponentInParent<Door>();
 
                 if (door != null)
                 {
-                    Debug.Log("Door detected!");
                     door.OpenDoor();
+                }
+
+                // Notice Board
+                NoticeManager notice = hit.collider.GetComponent<NoticeManager>();
+
+                if (notice != null)
+                {
+                    notice.ToggleNotice();
                 }
             }
         }
