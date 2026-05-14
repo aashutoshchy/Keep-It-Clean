@@ -37,7 +37,7 @@ public class UIManager : MonoBehaviour
     public void OnPause()
     {
         pauseUI.SetActive(true);
-
+        
         Cursor.lockState = CursorLockMode.None;
         Cursor.visible = true;
 
