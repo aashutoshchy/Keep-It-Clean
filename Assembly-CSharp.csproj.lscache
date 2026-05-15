@@ -85,9 +85,6 @@ Assets/
  Grass And Flowers Pack 1/Example Scene/SimpleTextureDrawing.cs
  Scripts/
   DoorRaycast.cs
-  FanRotate.cs
-  FixMaterials.cs
-  LifeCycleExample.cs
   MainMenu.cs
   MusicToggle.cs
   NextLevel.cs
