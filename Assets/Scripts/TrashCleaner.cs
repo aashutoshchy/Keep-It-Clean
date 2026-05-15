@@ -2,17 +2,13 @@ using UnityEngine;
 
 public class TrashCleaner : MonoBehaviour
 {
-    public ScoreManager scoreManager;
-    public float range = 5f;
+    public NextLevelUI nextLevelUI;
 
-    void Start()
-    {
-        scoreManager = FindFirstObjectByType<ScoreManager>();
-    }
+    public float range = 5f;
 
     void Update()
     {
-        if (Input.GetMouseButtonDown(0)) // Left click
+        if (Input.GetMouseButtonDown(0))
         {
             Ray ray = Camera.main.ScreenPointToRay(
                 new Vector3(Screen.width / 2, Screen.height / 2)
@@ -22,9 +18,10 @@ public class TrashCleaner : MonoBehaviour
 
             if (Physics.Raycast(ray, out hit, range))
             {
-                if (hit.collider.GetComponentInParent<Transform>().CompareTag("Trash"))
+                if (hit.collider.CompareTag("Trash"))
                 {
-                    scoreManager.AddScore(1);
+                    nextLevelUI.AddScore();
+
                     Destroy(hit.collider.transform.root.gameObject);
                 }
             }

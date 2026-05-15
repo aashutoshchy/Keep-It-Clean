@@ -90,6 +90,8 @@ Assets/
   LifeCycleExample.cs
   MainMenu.cs
   MusicToggle.cs
+  NextLevel.cs
+  NextLevelUI.cs
   NoticeManager.cs
   PauseResumeManager.cs
   ScoreManager.cs
