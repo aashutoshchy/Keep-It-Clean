@@ -1,7 +1,7 @@
 using UnityEngine;
 using DoorScript;
 
-public class DoorRaycast : MonoBehaviour
+public class Raycast : MonoBehaviour
 {
     public float distance = 7f;
 
@@ -30,6 +30,14 @@ public class DoorRaycast : MonoBehaviour
                 if (notice != null)
                 {
                     notice.ToggleNotice();
+                }
+
+                // Bell
+                Bell bell = hit.collider.GetComponent<Bell>();
+
+                if (bell != null)
+                {
+                    bell.RingBell();
                 }
             }
         }

@@ -2,19 +2,19 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
-public class NextLevel : MonoBehaviour
+public class PlayAgain : MonoBehaviour
 {
 
-    public GameObject nextLevelUI;
+    // public GameObject;
 
-   public void onNext()
+   public void playAgain()
     {
 
             Time.timeScale = 1f;
             Cursor.lockState = CursorLockMode.Locked;
             Cursor.visible = false;
 
-            SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
+            SceneManager.LoadScene(1);
     }
 
    public void onExit()

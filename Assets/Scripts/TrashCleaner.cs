@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class TrashCleaner : MonoBehaviour
 {
-    public NextLevelUI nextLevelUI;
+    public GameFinishUI panel;
 
     public float range = 5f;
 
@@ -20,8 +20,8 @@ public class TrashCleaner : MonoBehaviour
             {
                 if (hit.collider.CompareTag("Trash"))
                 {
-                    nextLevelUI.AddScore();
-
+                    panel.AddScore();
+                    GetComponent<AudioSource>().Play();
                     Destroy(hit.collider.transform.root.gameObject);
                 }
             }

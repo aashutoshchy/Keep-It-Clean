@@ -1,9 +1,9 @@
 using UnityEngine;
 using TMPro;
 
-public class NextLevelUI : MonoBehaviour
+public class GameFinishUI : MonoBehaviour
 {
-    public GameObject nextLevelUI;
+    public GameObject gameFinishUI;
 
     public TMP_Text scoreText;
 
@@ -11,7 +11,7 @@ public class NextLevelUI : MonoBehaviour
 
     void Start()
     {
-        nextLevelUI.SetActive(false);
+        gameFinishUI.SetActive(false);
 
         scoreText.text = "Score: 0";
     }
@@ -22,10 +22,10 @@ public class NextLevelUI : MonoBehaviour
 
         scoreText.text = "Score: " + score;
 
-        if (score >= 2)
+        if (score >= 8)
         {
-            nextLevelUI.SetActive(true);
-
+            GetComponent<AudioSource>().Play();
+            gameFinishUI.SetActive(true);
             Cursor.lockState = CursorLockMode.None;
             Cursor.visible = true;
 
